@@ -14,7 +14,7 @@ void main(string[] args){
 	*/
 
 	if(args.length != 2){
-		writeln("usage: dub -- \"./assets/game.json\"");
+		writeln("usage: dub -- \"./assets/graph.json\"");
 		exit(1);
 	} else {
 		writeln("Starting with args:\n", args);
