@@ -1,0 +1,11 @@
+{
+	"description": "A minimal D application.",
+	"dependencies": {
+	},
+	"authors": [
+		"hridhay"
+	],
+	"copyright": "Copyright © 2026, hridhay",
+	"license": "proprietary",
+	"name": "prog"
+}
