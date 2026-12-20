@@ -10,5 +10,5 @@ struct Graph(Node = int, bool directed = false) {
         if (!directed) adj[v] ~= u;
     }
 
-    auto neighbors(NodeT u) { return adj.get(u, []); }
+    auto neighbors(Node u) { return adj.get(u, []); }
 }
