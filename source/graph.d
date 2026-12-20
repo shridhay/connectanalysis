@@ -2,8 +2,8 @@ module graph;
 import node;
 import std.stdio;
 
-struct Graph(NodeT = int, bool directed = false) {
-    NodeT[][NodeT] adj;
+struct Graph(Node = int, bool directed = false) {
+    Node[][NodeT] adj;
 
     void addEdge(NodeT u, NodeT v) {
         adj[u] ~= v;
