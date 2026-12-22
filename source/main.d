@@ -5,21 +5,15 @@ module main;
 
 import std.stdio;
 import core.stdc.stdlib;
-import graph;
+import graph, app;
 
 /// Entry point to program
 void main(string[] args){
-	
-	/**
-	*	The reason I designed it this way is so a game player could hypothetically have more than one game instance 
-	*	(more than one game.json file) and be able to run each game instance separately instead of having one that is 
-	*	“hard-coded” into the game instead.
-	*/
-
 	if(args.length != 2){
 		writeln("usage: dub -- \"./assets/graph.json\"");
 		exit(1);
 	} else {
 		writeln("Starting with args:\n", args);
+		App app = App(args);
 	}
 } 
