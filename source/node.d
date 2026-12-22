@@ -1,5 +1,6 @@
 module node;
 
+import std.stdio, std.typecons;
 import core.atomic : atomicOp;
 
 struct Node(T = ulong){
