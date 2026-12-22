@@ -1,8 +1,11 @@
+module app;
+
 /// Run with: 'dub'
 /// You can run the Game Engine with dub -- "./assets/game.json"
 
 import std.stdio;
 import core.stdc.stdlib;
+import graph;
 
 /// Entry point to program
 void main(string[] args){
@@ -18,12 +21,12 @@ void main(string[] args){
 		exit(1);
 	} else {
 		writeln("Starting with args:\n", args);
+		Graph!(ulong, false) graph = Graph!(ulong, false)(4);
+		graph.addEdge(1, 2, 1);
+
+
+
+
+
 	}
-
-	/**
-	Declare a new instance of the game application, and then call the "LoadGame" function on the "./assets/game.json" file.
-	*/
-
-	GameApplication app = GameApplication("D SDL Application", args);
-	app.LoadGame(args[1]);
 } 
