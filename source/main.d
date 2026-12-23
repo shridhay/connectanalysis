@@ -1,7 +1,7 @@
 module main;
 
 /// Run with: 'dub'
-/// You can run the Game Engine with dub -- "./assets/game.json"
+/// You can run the Game Engine with dub -- "./assets/graph.json"
 
 import std.stdio;
 import core.stdc.stdlib;
