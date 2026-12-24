@@ -12,16 +12,16 @@ struct Node(T = ulong){
         this.id = atomicOp!"+="(nextId, 1);
         nextId = atomicOp!"+="(nextId, 1);
     }
-    void addNeighbor(T neighbor){
+    void add_neighbor(T neighbor){
         neighbors ~= neighbor;
     }
-    void addForward(T neighbor){
+    void add_forward(T neighbor){
         forward ~= neighbor;
     }
-    void addBackward(T neighbor){
+    void add_backward(T neighbor){
         backward ~= neighbor;   
     }
-    bool hasNeighbor(T neighbor){
+    bool has_neighbor(T neighbor){
         foreach(n; neighbors){
             if(n == neighbor){
                 return true;
