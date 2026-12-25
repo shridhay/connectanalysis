@@ -5,7 +5,7 @@ module main;
 
 import std.stdio;
 import core.stdc.stdlib;
-import graph, app;
+import app;
 
 /// Entry point to program
 void main(string[] args){
