@@ -1,2 +1,4 @@
 # Connectanalysis
-ConnectAnalysis is a graph library for creating and analyzing social graph networks.
+ConnectAnalysis is a graph library for creating and analyzing social graph networks. This includes graphs that are directed, digraphs, graphs with self-loops and multigraphs. The stated goal of this project is to develop a faster alternative to Python's NetworkX library in the D programming language.
+
+
